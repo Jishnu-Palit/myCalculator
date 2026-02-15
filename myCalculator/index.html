@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Calculator | EVO Utilities</title>
+  <link rel="stylesheet" href="calculator.css" />
+</head>
+<body>
+  <h1>My Calculator</h1>
+  <main class="calculator" aria-label="Calculator">
+    <section class="display">
+      <div class="expression" id="expression" aria-live="polite"></div>
+      <div class="result" id="result" aria-live="polite">0</div>
+    </section>
+ 
+    <section class="keys" role="group" aria-label="Calculator keys">
+      <button class="key fn" data-action="ac" aria-label="All clear">AC</button>
+      <button class="key fn" data-action="clear" aria-label="Clear entry">CE</button>
+      <button class="key fn" data-action="backspace" aria-label="Backspace">⌫</button>
+      <button class="key op" data-value="/" aria-label="Divide">÷</button>
+
+      <button class="key num" data-value="7">7</button>
+      <button class="key num" data-value="8">8</button>
+      <button class="key num" data-value="9">9</button>
+      <button class="key op" data-value="*" aria-label="Multiply">×</button>
+
+      <button class="key num" data-value="4">4</button>
+      <button class="key num" data-value="5">5</button>
+      <button class="key num" data-value="6">6</button>
+      <button class="key op" data-value="-" aria-label="Subtract">−</button>
+
+      <button class="key num" data-value="1">1</button>
+      <button class="key num" data-value="2">2</button>
+      <button class="key num" data-value="3">3</button>
+      <button class="key op" data-value="+" aria-label="Add">+</button>
+
+      <button class="key fn" data-action="negate" aria-label="Toggle sign">±</button>
+      <button class="key num" data-value="0">0</button>
+      <button class="key fn" data-action="dot" aria-label="Decimal point">.</button>
+      <button class="key op" data-value="%" aria-label="Percent">%</button>
+
+      <button class="key eq" data-action="equals" aria-label="Equals">=</button>
+    </section>
+  </main>
+
+  <script src="calculator.js"></script>
+</body>
+</html>
